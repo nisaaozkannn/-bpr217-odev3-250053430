@@ -4,15 +4,44 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="19cb5783-4337-4efb-9431-cab83430bb61" name="Changes" comment="" />
+    <list default="true" id="19cb5783-4337-4efb-9431-cab83430bb61" name="Changes" comment=" Proje iskeleti, .gitignore ve README.md olusturuldu">
+      <change afterPath="$PROJECT_DIR$/src/hata/AsiriYukException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hata/CihazKapaliException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hata/GecersizDegerException.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "nisaaozkannn"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/nisaaozkannn/-bpr217-odev3-250053430.git",
+    "accountId": "6cdd1ca6-f80a-4260-9ed4-52fc79111e74"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 3,
   "fromUser": false
@@ -59,6 +88,10 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value=" Proje iskeleti, .gitignore ve README.md olusturuldu" />
+    <option name="LAST_COMMIT_MESSAGE" value=" Proje iskeleti, .gitignore ve README.md olusturuldu" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
