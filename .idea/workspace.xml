@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="19cb5783-4337-4efb-9431-cab83430bb61" name="Changes" comment=" Proje iskeleti, .gitignore ve README.md olusturuldu">
-      <change afterPath="$PROJECT_DIR$/src/hata/AsiriYukException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/hata/CihazKapaliException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/hata/GecersizDegerException.java" afterDir="false" />
+    <list default="true" id="19cb5783-4337-4efb-9431-cab83430bb61" name="Changes" comment="Arayuzler ve soyut Cihaz sinifi olusturuldu">
+      <change afterPath="$PROJECT_DIR$/src/cihaz/AkilliLamba.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/cihaz/CamasirMakinesi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/cihaz/Firin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/cihaz/Klima.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,6 +18,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -42,6 +44,9 @@
     "accountId": "6cdd1ca6-f80a-4260-9ed4-52fc79111e74"
   }
 }]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 3,
   "fromUser": false
@@ -91,7 +96,9 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value=" Proje iskeleti, .gitignore ve README.md olusturuldu" />
-    <option name="LAST_COMMIT_MESSAGE" value=" Proje iskeleti, .gitignore ve README.md olusturuldu" />
+    <MESSAGE value="hata paketi ve 3 ozel istisna sinifi olusturuldu" />
+    <MESSAGE value="Arayuzler ve soyut Cihaz sinifi olusturuldu" />
+    <option name="LAST_COMMIT_MESSAGE" value="Arayuzler ve soyut Cihaz sinifi olusturuldu" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
